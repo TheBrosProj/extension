@@ -9,4 +9,4 @@ export const FIREBASE_API_KEY = "AIzaSyA4JsIV-WevFvSRXfQWRpKUpvqWCheIxlQ";
  * Its authorized redirect URI must be `https://<extension-id>.chromiumapp.org/`.
  * A public identifier, not a secret; see README "Console setup".
  */
-export const GOOGLE_OAUTH_CLIENT_ID = "";
+export const GOOGLE_OAUTH_CLIENT_ID = "197012732766-j16vfms6i3knooo7fdhsp1jbtqcsqac9.apps.googleusercontent.com";
