@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Notes",
+  "description": "Send selections and pages to your Notes app, and keep your site blocklist in sync.",
+  "version": "2.0.0",
+  "minimum_chrome_version": "116",
+  "icons": { "16": "icon.png", "48": "icon.png", "128": "icon.png" },
+  "action": {
+    "default_title": "Notes",
+    "default_popup": "popup.html",
+    "default_icon": "icon.png"
+  },
+  "background": { "service_worker": "background.js", "type": "module" },
+  "permissions": ["activeTab", "contextMenus", "identity", "scripting", "storage"],
+  "host_permissions": ["https://prod.nandanvarma.com/*"],
+  "optional_host_permissions": ["https://*/*", "http://*/*"]
+}
