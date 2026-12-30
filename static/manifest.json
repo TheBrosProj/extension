@@ -4,6 +4,7 @@
   "description": "Send selections and pages to your Notes app, and keep your site blocklist in sync.",
   "version": "2.0.0",
   "minimum_chrome_version": "116",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAoX6QiGi5R8dt8RPNpZTjBMQs0cfsDXELc3kFBz5uCYnkNB6fiiCmk+EUGUOv2H7vn8//nbNdr0pyQYBfXcwGWpZOtrlnIs8xfrnVZJcfbu5VvFiZKg6szPC7KRbYqM+VNALGnuzcdDdlN6v7qSU4So0Lj4geEfDJMAOuabbdEeHdTG88N9hyL0DXoWaJAZsLRRkugeWY3VLoJPBBgeeNX1C1Al5OQKoDrcMzqy8+fCkbBJAXHh7v3wYXA1pJtpLpB+K6VaSB3MgBQ/lltuWIHRfCiw6DoZfdp61Hf2lcQeD0n74Hd10Dfr60XJukTZoKRxiqJ7t1MdNnDzi/vYbz0QIDAQAB",
   "icons": { "16": "icon.png", "48": "icon.png", "128": "icon.png" },
   "action": {
     "default_title": "Notes",

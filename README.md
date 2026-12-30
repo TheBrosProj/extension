@@ -32,10 +32,10 @@ Before sign-in works, set `GOOGLE_OAUTH_CLIENT_ID` in `src/config.ts` (see below
 
 ### Console setup (once)
 
-1. Google Cloud console (project behind Firebase `thebrosproj`) → APIs & Services → Credentials → create an OAuth client of type **Web application**. Add the authorized redirect URI `https://<extension-id>.chromiumapp.org/` (the extension ID is shown on `chrome://extensions`; the popup/worker can print it with `chrome.identity.getRedirectURL()`).
+1. Google Cloud console (project behind Firebase `thebrosproj`) → APIs & Services → Credentials → create an OAuth client of type **Web application**. Add the authorized redirect URI `https://hhedfagabagccocjjhflifmocjadgdip.chromiumapp.org/`.
 2. Put that client ID in `src/config.ts`.
 3. Firebase console → Authentication → Sign-in method: Google must be enabled (it already is for the web app). If the OAuth client is not the one Firebase created, add its client ID under Google → Web SDK configuration → whitelist client IDs.
-4. To keep the extension ID (and so the redirect URI) stable between unpacked and Web Store builds, add a `"key"` to `static/manifest.json` (the Web Store developer dashboard shows the public key), or register the Web Store ID's redirect URI as well.
+4. The `"key"` in `static/manifest.json` pins the extension ID to `hhedfagabagccocjjhflifmocjadgdip` for unpacked and Web Store builds. Its private key is kept outside the repo; it is only needed to pack a `.crx` yourself.
 
 ### Load unpacked
 
